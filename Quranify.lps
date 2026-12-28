@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <PathDelim Value="\"/>
+    <Version Value="12"/>
+    <BuildModes Active="Default"/>
+    <Units>
+      <Unit>
+        <Filename Value="Quranify.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <TopLine Value="15"/>
+        <CursorPos Y="42"/>
+        <UsageCount Value="22"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\ui\uq_main.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="MainForm"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <EditorIndex Value="1"/>
+        <TopLine Value="449"/>
+        <CursorPos X="4" Y="463"/>
+        <UsageCount Value="22"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\core\uq_types.pas"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="11"/>
+        <TopLine Value="167"/>
+        <CursorPos X="5" Y="194"/>
+        <UsageCount Value="22"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\services\uq_prompt_builder.pas"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="-1"/>
+        <UsageCount Value="22"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\services\uq_gemini_client.pas"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="2"/>
+        <TopLine Value="158"/>
+        <CursorPos X="16" Y="172"/>
+        <UsageCount Value="22"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\services\uq_ai_worker.pas"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="-1"/>
+        <UsageCount Value="22"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\render\uq_html_renderer.pas"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="-1"/>
+        <UsageCount Value="22"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\ui\uq_surat.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="FormSurat"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <EditorIndex Value="9"/>
+        <TopLine Value="69"/>
+        <CursorPos X="11" Y="29"/>
+        <UsageCount Value="22"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\ui\uq_tema.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="FormTema"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <EditorIndex Value="10"/>
+        <TopLine Value="120"/>
+        <CursorPos X="5" Y="146"/>
+        <UsageCount Value="22"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\ui\uq_kata.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="FrmKata"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <EditorIndex Value="-1"/>
+        <UsageCount Value="22"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\ui\ui_quiz.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmQuiz"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <EditorIndex Value="-1"/>
+        <UsageCount Value="22"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\ui\udr_waiting.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmWait"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <EditorIndex Value="8"/>
+        <TopLine Value="10"/>
+        <CursorPos Y="130"/>
+        <UsageCount Value="22"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\ui\uq_splash.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="FormSplash"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <EditorIndex Value="-1"/>
+        <UsageCount Value="22"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\ui\uq_dm.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="DMQuranify"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="DataModule"/>
+        <EditorIndex Value="6"/>
+        <TopLine Value="169"/>
+        <CursorPos X="33" Y="156"/>
+        <UsageCount Value="21"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\ui\unitabout.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="FormAbout"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <UnitName Value="UnitAbout"/>
+        <EditorIndex Value="5"/>
+        <UsageCount Value="20"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\ui\uq_disclaimer.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="FormDisclaimer"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <IsVisibleTab Value="True"/>
+        <EditorIndex Value="3"/>
+        <TopLine Value="81"/>
+        <CursorPos X="3" Y="92"/>
+        <UsageCount Value="20"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\ui\uabout.pas"/>
+        <ComponentName Value="FAbout"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="6"/>
+        <CursorPos X="12" Y="16"/>
+        <UsageCount Value="22"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\ui\uabout.lfm"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="4460"/>
+        <CursorPos X="4" Y="4486"/>
+        <UsageCount Value="11"/>
+        <DefaultSyntaxHighlighter Value="LFM"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\ui\uq_dm.lfm"/>
+        <EditorIndex Value="7"/>
+        <CursorPos X="4" Y="8"/>
+        <UsageCount Value="11"/>
+        <Loaded Value="True"/>
+        <DefaultSyntaxHighlighter Value="LFM"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src\ui\uq_disclaimer.lfm"/>
+        <EditorIndex Value="4"/>
+        <TopLine Value="368"/>
+        <CursorPos X="58" Y="384"/>
+        <UsageCount Value="10"/>
+        <Loaded Value="True"/>
+        <DefaultSyntaxHighlighter Value="LFM"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="29">
+      <Position>
+        <Filename Value="src\ui\uq_tema.pas"/>
+        <Caret Line="26" Column="55" TopLine="18"/>
+      </Position>
+      <Position>
+        <Filename Value="src\ui\uq_tema.pas"/>
+        <Caret Line="136" Column="58" TopLine="120"/>
+      </Position>
+      <Position>
+        <Filename Value="src\core\uq_types.pas"/>
+        <Caret Line="7" Column="38"/>
+      </Position>
+      <Position>
+        <Filename Value="src\ui\uq_tema.pas"/>
+        <Caret Line="125" Column="32" TopLine="121"/>
+      </Position>
+      <Position>
+        <Filename Value="src\ui\uq_tema.pas"/>
+        <Caret Line="146" Column="5" TopLine="120"/>
+      </Position>
+      <Position>
+        <Filename Value="src\ui\uq_main.pas"/>
+        <Caret Line="53" Column="21" TopLine="40"/>
+      </Position>
+      <Position>
+        <Filename Value="src\ui\uq_main.pas"/>
+        <Caret Line="54" Column="21" TopLine="40"/>
+      </Position>
+      <Position>
+        <Filename Value="src\ui\uq_main.pas"/>
+        <Caret Line="53" Column="21" TopLine="40"/>
+      </Position>
+      <Position>
+        <Filename Value="src\ui\uq_dm.lfm"/>
+      </Position>
+      <Position>
+        <Filename Value="src\ui\uq_dm.lfm"/>
+        <Caret Line="8" Column="4"/>
+      </Position>
+      <Position>
+        <Filename Value="src\ui\uq_main.pas"/>
+        <Caret Line="1644" Column="23" TopLine="1640"/>
+      </Position>
+      <Position>
+        <Filename Value="src\ui\uq_main.pas"/>
+        <Caret Line="1600" Column="5" TopLine="1574"/>
+      </Position>
+      <Position>
+        <Filename Value="src\ui\uq_main.pas"/>
+        <Caret Line="10" Column="29"/>
+      </Position>
+      <Position>
+        <Filename Value="src\ui\uq_main.pas"/>
+        <Caret Line="9" Column="27"/>
+      </Position>
+      <Position>
+        <Filename Value="src\ui\uq_main.pas"/>
+        <Caret Line="1600" Column="5" TopLine="1574"/>
+      </Position>
+      <Position>
+        <Filename Value="src\ui\uq_main.pas"/>
+        <Caret Line="13" Column="56"/>
+      </Position>
+      <Position>
+        <Filename Value="src\ui\uq_disclaimer.pas"/>
+        <Caret Line="99" Column="5" TopLine="73"/>
+      </Position>
+      <Position>
+        <Filename Value="src\ui\uq_disclaimer.lfm"/>
+        <Caret Line="8" Column="59"/>
+      </Position>
+      <Position>
+        <Filename Value="src\ui\uq_disclaimer.lfm"/>
+        <Caret Line="397" Column="4" TopLine="322"/>
+      </Position>
+      <Position>
+        <Filename Value="src\ui\uq_disclaimer.lfm"/>
+        <Caret Line="395" Column="4" TopLine="368"/>
+      </Position>
+      <Position>
+        <Filename Value="src\ui\uq_main.pas"/>
+        <Caret Line="454" Column="94" TopLine="440"/>
+      </Position>
+      <Position>
+        <Filename Value="src\ui\uq_main.pas"/>
+        <Caret Line="462" Column="94" TopLine="448"/>
+      </Position>
+      <Position>
+        <Filename Value="src\ui\uq_main.pas"/>
+        <Caret Line="461" Column="94" TopLine="447"/>
+      </Position>
+      <Position>
+        <Filename Value="src\ui\uq_main.pas"/>
+        <Caret Line="1475" Column="26" TopLine="1472"/>
+      </Position>
+      <Position>
+        <Filename Value="src\ui\uq_main.pas"/>
+        <Caret Line="1594" Column="24" TopLine="1590"/>
+      </Position>
+      <Position>
+        <Filename Value="src\ui\uq_disclaimer.pas"/>
+        <Caret Line="99" Column="5" TopLine="71"/>
+      </Position>
+      <Position>
+        <Filename Value="src\ui\uq_disclaimer.pas"/>
+        <Caret Line="100" Column="5" TopLine="74"/>
+      </Position>
+      <Position>
+        <Filename Value="src\ui\uq_disclaimer.pas"/>
+        <Caret Line="86" Column="32" TopLine="75"/>
+      </Position>
+      <Position>
+        <Filename Value="src\ui\uq_disclaimer.pas"/>
+        <Caret Line="61" Column="16" TopLine="47"/>
+      </Position>
+      <Position>
+        <Filename Value="src\ui\uq_disclaimer.pas"/>
+        <Caret Line="92" Column="3" TopLine="81"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+</CONFIG>

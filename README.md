@@ -1,6 +1,6 @@
 # Quranify — Read. Reflect. Transform
 
-**Quranify** adalah aplikasi desktop studi Al-Quran, Tafsir, Hadits, dan pembelajaran interaktif berbasis **Lazarus IDE & Modern Free Pascal (`{$mode objfpc}{$H+}`)** dengan dukungan rendering **WebView2**, basis data lokal **SQLite (ZeosLib 8.0)**, dan integrasi **Google Gemini AI** secara *asynchronous*.
+**Quranify** adalah aplikasi desktop studi Al-Quran, Tafsir, Hadits, dan pembelajaran interaktif berbasis dengan dukungan rendering **WebView2**, basis data lokal **SQLite (ZeosLib 8.0)**, dan integrasi **Google Gemini AI** secara *asynchronous*.
 
 ---
 
@@ -32,40 +32,4 @@
 
 ---
 
-## 🏗️ Arsitektur Proyek
 
-Kode sumber disusun dalam arsitektur modular 3-tier (*acyclic dependency*) tanpa ketergantungan sirkular antar form:
-
-```text
-Quranify/
-├── Quranify.lpr                      # Entry point aplikasi
-├── Quranify.lpi                      # Konfigurasi proyek Lazarus
-├── .gitignore
-├── src/
-│   ├── core/
-│   │   └── uq_types.pas              # Enums, records, & tipe callback event
-│   ├── data/
-│   │   ├── uq_dm.pas                 # TDataModule terpusat (ZeosLib 8 + SQLite tuning)
-│   │   └── uq_dm.lfm
-│   ├── services/
-│   │   ├── uq_prompt_builder.pas     # Engine penyusun prompt AI terpusat
-│   │   ├── uq_gemini_client.pas      # HTTP client Gemini + TJSONObject + rotasi API key
-│   │   └── uq_ai_worker.pas          # TThread worker + Synchronize callback
-│   ├── render/
-│   │   └── uq_html_renderer.pas      # HTML builder (TStringBuilder + CSS cache)
-│   └── ui/
-│       ├── uq_main.pas / .lfm        # Form utama (orkestrasi UI & WebView2)
-│       ├── uq_surat.pas / .lfm       # Panel daftar surat
-│       ├── uq_tema.pas / .lfm        # Panel daftar tema
-│       ├── uq_kata.pas / .lfm        # Panel bedah kata & variasi akar kata
-│       ├── ui_quiz.pas / .lfm        # Modul kuis interaktif
-│       ├── udr_waiting.pas / .lfm    # Modal progres AI (support cancel)
-│       ├── uq_splash.pas / .lfm      # Splash screen
-│       └── uabout.pas / .lfm         # Dialog informasi aplikasi
-├── lib/                              # Artefak kompilasi (.ppu / .o)
-└── bin/                              # Output executable & aset runtime
-    └── support/
-        ├── SQLite3.dll
-        ├── key.inf.example
-        ├── data/                     # utsmani.db, hadists/, Tafsirs/
-        └── style/                    # File CSS tampilan WebView2

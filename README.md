@@ -2,7 +2,9 @@
 
 **Quranify** adalah aplikasi desktop studi Al-Quran, Tafsir, Hadits, dan pembelajaran interaktif berbasis dengan dukungan rendering **WebView2**, basis data lokal **SQLite (ZeosLib 8.0)**, dan integrasi **Google Gemini AI** secara *asynchronous*.
 
----
+<img width="1365" height="719" alt="image" src="https://github.com/user-attachments/assets/396875bc-bad9-4500-8890-69ef03331f00" />
+
+
 
 ## ✨ Fitur Utama
 

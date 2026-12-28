@@ -1,0 +1,427 @@
+object FormDisclaimer: TFormDisclaimer
+  Left = 400
+  Height = 618
+  Top = 120
+  Width = 663
+  BorderIcons = [biSystemMenu]
+  BorderStyle = bsDialog
+  Caption = 'Disklaimer & Ketentuan Penggunaan — Quranify'
+  ClientHeight = 618
+  ClientWidth = 663
+  Color = 16316148
+  Font.Color = 3615007
+  Font.Height = -12
+  Font.Name = 'Verdana'
+  Position = poScreenCenter
+  LCLVersion = '4.8.0.0'
+  OnCreate = FormCreate
+  object pnHeader: TPanel
+    Left = 0
+    Height = 64
+    Top = 0
+    Width = 663
+    Align = alTop
+    BevelOuter = bvNone
+    ClientHeight = 64
+    ClientWidth = 663
+    Color = 3293979
+    ParentBackground = False
+    ParentColor = False
+    TabOrder = 0
+    object lbTitle: TLabel
+      Left = 16
+      Height = 28
+      Top = 10
+      Width = 631
+      Align = alTop
+      Alignment = taCenter
+      AutoSize = False
+      BorderSpacing.Left = 16
+      BorderSpacing.Top = 10
+      BorderSpacing.Right = 16
+      Caption = 'Disklaimer & Ketentuan Penggunaan'
+      Font.Color = clWhite
+      Font.Height = -18
+      Font.Name = 'Verdana'
+      Font.Style = [fsBold]
+      ParentColor = False
+      ParentFont = False
+    end
+    object lbSubtitle: TLabel
+      Left = 16
+      Height = 20
+      Top = 40
+      Width = 631
+      Align = alTop
+      Alignment = taCenter
+      AutoSize = False
+      BorderSpacing.Left = 16
+      BorderSpacing.Top = 2
+      BorderSpacing.Right = 16
+      Caption = 'Quranify — Read. Reflect. Transform.'
+      Font.Color = 14480344
+      Font.Height = -12
+      Font.Name = 'Verdana'
+      ParentColor = False
+      ParentFont = False
+    end
+  end
+  object pnAccent: TPanel
+    Left = 0
+    Height = 4
+    Top = 64
+    Width = 663
+    Align = alTop
+    BevelOuter = bvNone
+    Color = 14480344
+    ParentBackground = False
+    ParentColor = False
+    TabOrder = 1
+  end
+  object sbContent: TScrollBox
+    Left = 7
+    Height = 460
+    Top = 75
+    Width = 649
+    HorzScrollBar.Page = 640
+    VertScrollBar.Page = 413
+    Align = alClient
+    BorderSpacing.Around = 7
+    BorderStyle = bsNone
+    ClientHeight = 460
+    ClientWidth = 649
+    Color = 16316148
+    ParentBackground = False
+    ParentColor = False
+    TabOrder = 2
+    object pnCardBorder: TPanel
+      Left = 9
+      Height = 428
+      Top = 9
+      Width = 631
+      Align = alClient
+      BorderSpacing.Bottom = 14
+      BorderSpacing.Around = 9
+      BevelOuter = bvNone
+      ClientHeight = 428
+      ClientWidth = 631
+      Color = 15393756
+      ParentBackground = False
+      ParentColor = False
+      TabOrder = 0
+      object pnCard: TPanel
+        Left = 0
+        Height = 428
+        Top = 0
+        Width = 631
+        Align = alClient
+        BevelOuter = bvNone
+        ClientHeight = 428
+        ClientWidth = 631
+        Color = clWhite
+        ParentBackground = False
+        ParentColor = False
+        TabOrder = 0
+        object lbIntro: TLabel
+          Left = 5
+          Height = 20
+          Top = 5
+          Width = 621
+          Align = alTop
+          AutoSize = False
+          BorderSpacing.Around = 5
+          Caption = 'Sebelum menggunakan aplikasi Quranify, harap baca dan pahami ketentuan berikut:'
+          Font.Color = 3615007
+          Font.Height = -13
+          Font.Name = 'Verdana'
+          Font.Style = [fsBold]
+          ParentColor = False
+          ParentFont = False
+          WordWrap = True
+        end
+        object lbJudul1: TLabel
+          Left = 5
+          Height = 20
+          Top = 30
+          Width = 621
+          Align = alTop
+          AutoSize = False
+          BorderSpacing.Around = 5
+          Caption = '1. Sumber Basis Data Terbuka'
+          Font.Color = 3293979
+          Font.Height = -13
+          Font.Name = 'Verdana'
+          Font.Style = [fsBold]
+          ParentColor = False
+          ParentFont = False
+        end
+        object lbIsi1: TLabel
+          Left = 5
+          Height = 48
+          Top = 55
+          Width = 621
+          Align = alClient
+          AutoSize = False
+          BorderSpacing.Around = 5
+          Caption = 'Data Al-Quran, terjemahan, tafsir, dan hadits di dalam aplikasi ini dihimpun dari repositori sumber terbuka (open-source), antara lain:'
+          Font.Color = 3615007
+          Font.Height = -13
+          Font.Name = 'Verdana'
+          ParentColor = False
+          ParentFont = False
+          WordWrap = True
+        end
+        object pnLinks: TPanel
+          Left = 5
+          Height = 79
+          Top = 108
+          Width = 621
+          Align = alBottom
+          Anchors = [akTop, akLeft, akRight, akBottom]
+          BorderSpacing.Around = 5
+          BevelOuter = bvNone
+          ClientHeight = 79
+          ClientWidth = 621
+          Color = 15857908
+          ParentBackground = False
+          ParentColor = False
+          TabOrder = 0
+          object lbLink1: TLabel
+            Cursor = crHandPoint
+            Left = 12
+            Height = 16
+            Hint = 'Buka https://github.com/fawazahmed0/quran-api di browser'
+            Top = 7
+            Width = 303
+            Caption = '• https://github.com/fawazahmed0/quran-api'
+            Font.Color = 14175773
+            Font.Height = -13
+            Font.Name = 'Verdana'
+            ParentColor = False
+            ParentFont = False
+            ParentShowHint = False
+            ShowHint = True
+            OnClick = lbLink1Click
+          end
+          object lbLink2: TLabel
+            Cursor = crHandPoint
+            Left = 12
+            Height = 16
+            Hint = 'Buka https://qul.tarteel.ai/ di browser'
+            Top = 28
+            Width = 155
+            Caption = '• https://qul.tarteel.ai/'
+            Font.Color = 14175773
+            Font.Height = -13
+            Font.Name = 'Verdana'
+            ParentColor = False
+            ParentFont = False
+            ParentShowHint = False
+            ShowHint = True
+            OnClick = lbLink2Click
+          end
+          object lbLink3: TLabel
+            Cursor = crHandPoint
+            Left = 12
+            Height = 16
+            Hint = 'Buka https://qul.tarteel.ai/ di browser'
+            Top = 48
+            Width = 351
+            Caption = '• https://github.com/MohammedArab1/ThaqalaynAPI'
+            Font.Color = 14175773
+            Font.Height = -13
+            Font.Name = 'Verdana'
+            ParentColor = False
+            ParentFont = False
+            ParentShowHint = False
+            ShowHint = True
+            OnClick = lbLink3Click
+          end
+        end
+        object lbIsi1Note: TLabel
+          Left = 5
+          Height = 35
+          Top = 192
+          Width = 621
+          Align = alBottom
+          Anchors = [akTop, akLeft, akRight, akBottom]
+          AutoSize = False
+          BorderSpacing.Around = 5
+          Caption = 'Jika ditemukan kekeliruan teks, harakat, atau terjemahan, harap merujuk pada mushaf cetak standar serta kitab asli yang mu''tabar.'
+          Font.Color = 6903111
+          Font.Height = -12
+          Font.Name = 'Verdana'
+          ParentColor = False
+          ParentFont = False
+          WordWrap = True
+        end
+        object pnWarnBorder: TPanel
+          Left = 5
+          Height = 91
+          Top = 232
+          Width = 621
+          Align = alBottom
+          Anchors = [akTop, akLeft, akRight, akBottom]
+          BorderSpacing.Around = 5
+          BevelOuter = bvNone
+          ClientHeight = 91
+          ClientWidth = 621
+          Color = 13290238
+          ParentBackground = False
+          ParentColor = False
+          TabOrder = 1
+          object pnWarn: TPanel
+            Left = 1
+            Height = 89
+            Top = 1
+            Width = 619
+            Align = alClient
+            BorderSpacing.Around = 1
+            BevelOuter = bvNone
+            ClientHeight = 89
+            ClientWidth = 619
+            Color = 15921918
+            ParentBackground = False
+            ParentColor = False
+            TabOrder = 0
+            object lbJudul2: TLabel
+              Left = 12
+              Height = 20
+              Top = 8
+              Width = 595
+              Anchors = [akTop, akLeft, akRight]
+              AutoSize = False
+              Caption = '2. Larangan Mengubah Teks Asli Database'
+              Font.Color = 1842331
+              Font.Height = -13
+              Font.Name = 'Verdana'
+              Font.Style = [fsBold]
+              ParentColor = False
+              ParentFont = False
+            end
+            object lbIsi2: TLabel
+              Left = 12
+              Height = 56
+              Top = 30
+              Width = 595
+              Anchors = [akTop, akLeft, akRight]
+              AutoSize = False
+              Caption = 'Demi menjaga keaslian dan kehormatan wahyu serta khazanah keilmuan Islam, pengguna DILARANG KERAS mengubah, menyunting, menambah, atau mengurangi teks asli Al-Quran, Hadits, dan Tafsir yang terdapat di dalam file database aplikasi ini.'
+              Font.Color = 1842331
+              Font.Height = -12
+              Font.Name = 'Verdana'
+              ParentColor = False
+              ParentFont = False
+              WordWrap = True
+            end
+          end
+        end
+        object lbJudul3: TLabel
+          Left = 4
+          Height = 18
+          Top = 328
+          Width = 623
+          Align = alBottom
+          Anchors = [akTop, akLeft, akRight, akBottom]
+          AutoSize = False
+          BorderSpacing.Around = 4
+          Caption = '3. Tetap Merujuk kepada Ahli Agama'
+          Font.Color = 3293979
+          Font.Height = -13
+          Font.Name = 'Verdana'
+          Font.Style = [fsBold]
+          ParentColor = False
+          ParentFont = False
+        end
+        object lbIsi3: TLabel
+          Left = 4
+          Height = 74
+          Top = 350
+          Width = 623
+          Align = alBottom
+          Anchors = [akTop, akLeft, akRight, akBottom]
+          AutoSize = False
+          BorderSpacing.Around = 4
+          Caption = 'Quranify — termasuk seluruh fitur terjemahan, bedah ayat, munajat, dan penulisan berbasis kecerdasan buatan (AI) — semata-mata berfungsi sebagai alat bantu studi. Untuk memahami ilmu-ilmu Al-Quran, Tafsir, Hadits, serta penetapan hukum agama secara benar dan mendalam, pengguna harus tetap belajar dan merujuk kepada ulama, ustadz, atau ahli agama yang kompeten.'
+          Font.Color = 3615007
+          Font.Height = -12
+          Font.Name = 'Verdana'
+          ParentColor = False
+          ParentFont = False
+          WordWrap = True
+        end
+      end
+    end
+  end
+  object pnBottom: TPanel
+    Left = 0
+    Height = 76
+    Top = 542
+    Width = 663
+    Align = alBottom
+    BevelOuter = bvNone
+    ClientHeight = 76
+    ClientWidth = 663
+    Color = 16184046
+    ParentBackground = False
+    ParentColor = False
+    TabOrder = 3
+    object pnBottomLine: TPanel
+      Left = 0
+      Height = 1
+      Top = 0
+      Width = 663
+      Align = alTop
+      BevelOuter = bvNone
+      Color = 15788258
+      ParentBackground = False
+      ParentColor = False
+      TabOrder = 0
+    end
+    object cbSetuju: TCheckBox
+      Left = 20
+      Height = 18
+      Top = 10
+      Width = 502
+      Caption = 'Saya telah membaca, memahami, dan menyetujui seluruh ketentuan di atas.'
+      Font.Color = 3615007
+      Font.Height = -12
+      Font.Name = 'Verdana'
+      ParentFont = False
+      TabOrder = 1
+      OnChange = cbSetujuChange
+    end
+    object btLanjut: TButton
+      Left = 419
+      Height = 30
+      Top = 38
+      Width = 228
+      Anchors = [akTop, akRight]
+      Caption = 'Saya Mengerti & Lanjutkan'
+      Default = True
+      Enabled = False
+      Font.Color = 3615007
+      Font.Height = -12
+      Font.Name = 'Verdana'
+      Font.Style = [fsBold]
+      ModalResult = 1
+      ParentFont = False
+      TabOrder = 2
+    end
+    object btKeluar: TButton
+      Left = 299
+      Height = 30
+      Top = 38
+      Width = 106
+      Anchors = [akTop, akRight]
+      Cancel = True
+      Caption = 'Keluar'
+      Font.Color = 3615007
+      Font.Height = -12
+      Font.Name = 'Verdana'
+      ModalResult = 2
+      ParentFont = False
+      TabOrder = 3
+    end
+  end
+end

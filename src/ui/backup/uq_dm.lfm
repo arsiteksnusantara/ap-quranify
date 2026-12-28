@@ -1,0 +1,9 @@
+object DMQuranify: TDMQuranify
+  OnCreate = DataModuleCreate
+  OnDestroy = DataModuleDestroy
+  OldCreateOrder = False
+  Height = 150
+  HorizontalOffset = 300
+  VerticalOffset = 200
+  Width = 220
+end

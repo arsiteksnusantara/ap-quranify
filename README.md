@@ -1,3 +1,5 @@
+Dengan Nama Allah Yang Maha Pengasih Maha Penyayang
+
 # Quranify — Read. Reflect. Transform
 
 **Quranify** adalah aplikasi desktop studi Al-Quran, Tafsir, Hadits, dan pembelajaran interaktif berbasis dengan dukungan rendering **WebView2**, basis data lokal **SQLite (ZeosLib 8.0)**, dan integrasi **Google Gemini AI** secara *asynchronous*.

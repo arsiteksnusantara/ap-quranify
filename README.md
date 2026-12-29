@@ -1,6 +1,7 @@
-Dengan Nama Allah Yang Maha Pengasih Maha Penyayang
-
 # Quranify — Read. Reflect. Transform
+![Lazarus Supported](https://img.shields.io/badge/Lazarus-Supported-blue.svg)
+![FPC Supported](https://img.shields.io/badge/FPC-Supported-yellow.svg)
+![BGRABitmap](https://img.shields.io/badge/Dependency-BGRABitmap-brightgreen.svg)
 
 **Quranify** adalah aplikasi desktop studi Al-Quran, Tafsir, Hadits, dan pembelajaran interaktif berbasis dengan dukungan rendering **WebView2**, basis data lokal **SQLite (ZeosLib 8.0)**, dan integrasi **Google Gemini AI** secara *asynchronous*.
 

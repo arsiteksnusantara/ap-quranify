@@ -64,7 +64,7 @@ begin
   DS.Filtered := False;
   if Term <> '' then
   begin
-    DS.Filter := 'nama_surat LIKE ' + QuotedStr('*' + Term + '*');
+    DS.Filter := 'name_Simple LIKE ' + QuotedStr('%' + Term + '%');
     DS.Filtered := True;
   end;
 end;

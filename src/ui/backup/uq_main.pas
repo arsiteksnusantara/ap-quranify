@@ -10,7 +10,7 @@ uses
   Menus, DBGrids, HtmlView, IdThreadComponent, ZConnection, ZDataset,
   uWVBrowser, uWVWindowParent, uWVLoader, uWVBrowserBase, uWVTypes, uWVEvents,
   uWVTypeLibrary, TplColorPanelUnit, cyPageControl, ColorSpeedButton,
-  DTAnalogGauge, JvNavigationPane, RxDBGrid,
+  DTAnalogGauge, JvNavigationPane, RxDBGrid, UnitAbout, uq_disclaimer,
   // Modular Quranify units
   uq_types, uq_dm, uq_prompt_builder, uq_gemini_client, uq_ai_worker, uq_html_renderer,
   // Child forms
@@ -49,6 +49,12 @@ type
     lbNamaSurat: TLabel;
     lbSalah: TLabel;
     lbSkor: TLabel;
+    MainMenu1: TMainMenu;
+    MenuItem1: TMenuItem;
+    MenuItem2: TMenuItem;
+    MenuItem3: TMenuItem;
+    mnAbout: TMenuItem;
+    mnTerminate: TMenuItem;
     mTambahan: TMemo;
     pnJudulTafsir6: TJvNavPanelHeader;
     pnlDasboardQuiz: TPanel;
@@ -80,6 +86,7 @@ type
     rgPersona: TRadioGroup;
     Sanadset: TTabSheet;
     ScAyat: TScrollBar;
+    Separator1: TMenuItem;
     spBack: TSpeedButton;
     spBackAyat4: TSpeedButton;
     spBuatArtikel: TSpeedButton;
@@ -205,8 +212,11 @@ type
     procedure KoneksiAfterConnect(Sender: TObject);
     procedure KoneksihadistAfterConnect(Sender: TObject);
     procedure KoneksitsaqalaynAfterConnect(Sender: TObject);
+    procedure MenuItem3Click( Sender: TObject) ;
+    procedure mnAboutClick( Sender: TObject) ;
     procedure mnTafsirArabic1Click(Sender: TObject);
     procedure mnTafsirIndonesia1Click(Sender: TObject);
+    procedure mnTerminateClick( Sender: TObject) ;
     procedure Panel7Click(Sender: TObject);
     procedure pgMainChange(Sender: TObject);
     procedure rbInsightClick(Sender: TObject);
@@ -450,6 +460,8 @@ begin
   WindowState := wsMaximized;
   InitDataModule;
   InitEmbeddedForms;
+
+ // if not TFormDisclaimer.ExecuteDisclaimer(Self) then begin Application.Terminate; Exit; end;
 
   tabMain.Show;
   LoadAyatByNomorSurat('1');
@@ -1462,7 +1474,7 @@ end;
 
 procedure TMainForm.spQuiz1Click(Sender: TObject);
 begin
-  FFrmAbout.ShowModal;
+  FormAbout.ShowModal;
 end;
 
 procedure TMainForm.spBackClick(Sender: TObject);
@@ -1578,11 +1590,27 @@ begin
   LoadTafsirIndonesia(FCurrentAyahId);
 end;
 
+procedure TMainForm.mnTerminateClick( Sender: TObject) ;
+begin
+  Application.Terminate;
+end;
+
 { Legacy Stubs (dipertahankan selama komponen lama masih berada di uq_main.lfm) }
 
 procedure TMainForm.KoneksiAfterConnect(Sender: TObject); begin end;
 procedure TMainForm.KoneksihadistAfterConnect(Sender: TObject); begin end;
 procedure TMainForm.KoneksitsaqalaynAfterConnect(Sender: TObject); begin end;
+
+procedure TMainForm.MenuItem3Click( Sender: TObject) ;
+begin
+  OpenDocument(ExtractFilePath(Application.ExeName ) + 'support\help\Quranify_TutorialID.pdf's);
+end;
+
+procedure TMainForm.mnAboutClick( Sender: TObject) ;
+begin
+    FormAbout.ShowModal;
+end;
+
 procedure TMainForm.GroupBox2Click(Sender: TObject); begin end;
 procedure TMainForm.Panel7Click(Sender: TObject); begin end;
 procedure TMainForm.pgMainChange(Sender: TObject); begin end;
